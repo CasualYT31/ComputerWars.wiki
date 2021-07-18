@@ -1,1 +1,71 @@
 This page documents the interface between the engine and the scripts.
+
+
+## `error()`
+This function writes a string to the log file as an error, through the `game_engine` object.
+### Declaration
+```
+void error(const string& in)
+```
+### Parameters
+1. The string to write to the log file.
+
+
+## `getMusicVolume()`
+This function retrieves the volume of the game's music.
+### Declaration
+```
+float getMusicVolume()
+```
+### Returns
+The current base volume for all music.
+
+
+## `getSoundVolume()`
+This function retrieves the volume of the game's sounds.
+### Declaration
+```
+float getSoundVolume()
+```
+### Returns
+The current base volume for all sounds.
+
+
+## `info()`
+This function writes a string to the log file, through the `game_engine` object.
+### Declaration
+```
+void info(const string& in)
+```
+### Parameters
+1. The string to write to the log file.
+
+
+## `setMusicVolume()`
+This function updates the volume of the game's music.
+### Declaration
+```
+void setMusicVolume(const float)
+```
+### Parameters
+1. The new music volume. The value must be between `0.0` and `100.0`. If under or over the bounds, it will be adjusted upwards or downwards to the bound accordingly, and a warning will be logged.
+
+
+## `setSoundVolume()`
+This function updates the volume of the game's sound.
+### Declaration
+```
+void setSoundVolume(const float)
+```
+### Parameters
+1. The new sound volume. The value must be between `0.0` and `100.0`. If under or over the bounds, it will be adjusted upwards or downwards to the bound accordingly, and a warning will be logged.
+
+
+## `warn()`
+This function writes a string to the log file as a warning, through the `game_engine` object.
+### Declaration
+```
+void warn(const string& in)
+```
+### Parameters
+1. The string to write to the log file.
