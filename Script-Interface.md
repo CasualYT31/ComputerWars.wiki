@@ -45,6 +45,38 @@ void info(const string& in)
 1. The string to write to the log file.
 
 
+## `loadMusicConfig()`
+This function rereads the music JSON script and overwrites all music configurations with the contents of the JSON script.
+### Declaration
+```
+void loadMusicConfig()
+```
+
+
+## `loadSoundConfig()`
+This function rereads the sound JSON script and overwrites all sound configurations with the contents of the JSON script.
+### Declaration
+```
+void loadSoundConfig()
+```
+
+
+## `saveMusicConfig()`
+This function saves the current music configurations to the music JSON script. This essentially means saving the music volume to the engine's settings.
+### Declaration
+```
+void saveMusicConfig()
+```
+
+
+## `saveSoundConfig()`
+This function saves the current sound configurations to the sound JSON script. This essentially means saving the sound volume to the engine's settings.
+### Declaration
+```
+void saveSoundConfig()
+```
+
+
 ## `setMusicVolume()`
 This function updates the volume of the game's music.
 ### Declaration
