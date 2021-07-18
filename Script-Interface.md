@@ -1,4 +1,8 @@
-This page documents the interface between the engine and the scripts.
+This page documents the interface between the engine and the scripts. All of the below functions and methods are only accessible within the scripts, and not within the C++ engine code.
+
+
+# Global Functions
+These are functions that can be called at any time within the scripts and are not associated with an object type.
 
 
 ## `error()`
