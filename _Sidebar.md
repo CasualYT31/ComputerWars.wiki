@@ -1,4 +1,6 @@
-Script Interface Contents
+# Script Interface Contents
+
+### Global Functions
 * [`error()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#error)
 * [`getMusicVolume()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#getmusicvolume)
 * [`getSoundVolume()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#getsoundvolume)
