@@ -109,6 +109,14 @@ void loadSoundConfig()
 ```
 
 
+## `loadUIConfig()`
+This function rereads the user input JSON script and overwrites all user input configurations with the contents of the JSON script.
+### Declaration
+```
+void loadUIConfig()
+```
+
+
 ## `saveMusicConfig()`
 This function saves the current music configurations to the music JSON script. This essentially means saving the music volume to the engine's settings.
 ### Declaration
@@ -130,6 +138,14 @@ This function saves the current sound configurations to the sound JSON script. T
 ### Declaration
 ```
 void saveSoundConfig()
+```
+
+
+## `saveUIConfig()`
+This function saves the current user input configurations to the user input JSON script.
+### Declaration
+```
+void saveUIConfig()
 ```
 
 
