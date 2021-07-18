@@ -3,6 +3,8 @@
 ### Global Functions
 * [`error()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#error)
 * [`getFullscreen()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#getfullscreen)
+* [`getJoystickAxisThreshold()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#getjoystickaxisthreshold)
+* [`getJoystickID()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#getjoystickid)
 * [`getMusicVolume()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#getmusicvolume)
 * [`getSoundVolume()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#getsoundvolume)
 * [`getVSync()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#getvsync)
@@ -14,6 +16,8 @@
 * [`saveRendererConfig()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#saverendererconfig)
 * [`saveSoundConfig()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#savesoundconfig)
 * [`setFullscreen()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#setfullscreen)
+* [`setJoystickAxisThreshold()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#setjoystickaxisthreshold)
+* [`setJoystickID()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#setjoystickid)
 * [`setMusicVolume()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#setmusicvolume)
 * [`setSoundVolume()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#setsoundvolume)
 * [`setVSync()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#setvsync)
