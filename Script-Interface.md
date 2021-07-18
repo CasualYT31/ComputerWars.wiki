@@ -25,6 +25,26 @@ bool getFullscreen()
 The current fullscreen setting.
 
 
+## `getJoystickAxisThreshold()`
+This function retrieves the axis threshold assigned to the joystick.
+### Declaration
+```
+float getJoystickAxisThreshold()
+```
+### Returns
+The current joystick axis threshold.
+
+
+## `getJoystickID()`
+This function retrieves the ID of the joystick the game is using to gather joystick input.
+### Declaration
+```
+uint getJoystickID()
+```
+### Returns
+The ID of the joystick currently being used. This does not necessarily mean that the joystick with that ID is still connected, however.
+
+
 ## `getMusicVolume()`
 This function retrieves the volume of the game's music.
 ### Declaration
@@ -121,6 +141,26 @@ void setFullscreen(const bool)
 ```
 ### Parameters
 1. `TRUE` if the render window is to be in fullscreen mode, `FALSE` if it is to be windowed mode.
+
+
+## `setJoystickAxisThreshold()`
+This function sets the joystick axis threshold. The axis threshold describes how "hard" any joystick axis must be pushed in order for the game to register it as being pushed.
+### Declaration
+```
+void setJoystickAxisThreshold(float)
+```
+### Parameters
+1. The new joystick axis threshold. The value must be between `5.0` and `95.0`. If under or over the bounds, it will be adjusted upwards or downwards to the bound accordingly, and a warning will be logged.
+
+
+## `setJoystickID()`
+This function sets the ID of the joystick the game is to use to gather joystick input.
+### Declaration
+```
+void setJoystickID(uint)
+```
+### Parameters
+1. The ID of the joystick to use. If the ID did not refer to a valid, connected joystick, the ID will be reverted to the ID assigned prior, and a warning will be logged.
 
 
 ## `setMusicVolume()`
