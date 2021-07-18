@@ -1,6 +1,24 @@
 This page documents the interface between the engine and the scripts. All of the below functions and methods are only accessible within the scripts, and not within the C++ engine code.
 
 
+# Object Types
+These are the types of objects that can be created in Computer Wars' scripts.
+
+
+## `joystick_axis`
+This type is used to represent a joystick axis and its direction of input.
+### Declaration
+```
+class joystick_axis {
+    uint axis;
+    int direction;
+}
+```
+### Members
+* `axis` - The ID representing the joystick axis in particular. This is an [`sf::Joystick::Axis`](https://www.sfml-dev.org/documentation/2.5.1/classsf_1_1Joystick.php#a48db337092c2e263774f94de6d50baa7) value. If too large of an ID is given, via this object, into a function, it will be lowered down to the maximum possible value and a warning will be logged.
+* `direction` - Represents the direction that this joystick axis is to be pressed in. A positive value represents in the positive direction (including `0`), a negative value represents in the negative direction.
+
+
 # Global Functions
 These are functions that can be called at any time within the scripts and are not associated with an object type.
 
