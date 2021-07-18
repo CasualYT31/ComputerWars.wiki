@@ -1,5 +1,8 @@
 # Script Interface Contents
 
+### Object Types
+* [`joystick_axis`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#joystick_axis)
+
 ### Global Functions
 * [`error()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#error)
 * [`getFullscreen()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#getfullscreen)
