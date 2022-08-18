@@ -1,9 +1,6 @@
 # Script Interface Contents
 
-### Object Types
-* [`joystick_axis`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#joystick_axis)
-
-### Global Functions
+### `game_engine`
 * [`error()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#error)
 * [`getFullscreen()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#getfullscreen)
 * [`getJoystickAxisThreshold()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#getjoystickaxisthreshold)
@@ -12,6 +9,7 @@
 * [`getSoundVolume()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#getsoundvolume)
 * [`getVSync()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#getvsync)
 * [`info()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#info)
+* [`joystick_axis`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#joystick_axis)
 * [`loadMusicConfig()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#loadmusicconfig)
 * [`loadRendererConfig()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#loadrendererconfig)
 * [`loadSoundConfig()`](https://github.com/CasualYT31/ComputerWars/wiki/Script-Interface#loadsoundconfig)
