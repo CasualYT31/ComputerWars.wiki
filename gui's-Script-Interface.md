@@ -1,0 +1,1 @@
+This page documents the interface—registered by the `gui` class—between the engine and the scripts. All of the below functions and methods are only accessible within the scripts, and not within the C++ engine code.
