@@ -1,4 +1,4 @@
-This page documents the interface between the engine and the scripts. All of the below functions and methods are only accessible within the scripts, and not within the C++ engine code.
+This page documents the interface—registered by the `game_engine` class—between the engine and the scripts. All of the below functions and methods are only accessible within the scripts, and not within the C++ engine code.
 
 
 # Object Types
@@ -6,7 +6,7 @@ These are the types of objects that can be created in Computer Wars' scripts.
 
 
 ## `joystick_axis`
-This type is used to represent a joystick axis and its direction of input.
+This type represents a joystick axis and its direction of input.
 ### Declaration
 ```
 class joystick_axis {
