@@ -36,6 +36,42 @@ void setGUI(const string& in)
 ### Parameters
 1. The name of the menu to switch to, as defined within the JSON script passed to `gui`'s `load()` method.
 
+# BitmapButton Functions
+Global functions related to the bitmap button control.
+
+## `addBitmapButton()`
+This function creates a new bitmap button and adds it to a menu/container.
+### Declaration
+```
+void addBitmapButton(const string& in, const float x, const float y, const float w, const float h)
+```
+### Parameters
+1. The name of the bitmap button. Can be a full name, in which case the bitmap button will be added to the specified menu. If a menu isn't specified, the currently displayed menu will be assumed.
+2. The X coordinate of the new bitmap button relative to the container it is within.
+3. The Y coordinate of the new bitmap button relative to the container it is within.
+4. The width of the new bitmap button.
+5. The height of the new bitmap button.
+
+## `setBitmapButtonSprite()`
+This function assigns a new sprite to display on a bitmap button.
+### Declaration
+```
+void setBitmapButtonSprite(const string& in, const string& in)
+```
+### Parameters
+1. The name of the bitmap button.
+2. The key of the sprite to display. Currently, only sprites from the `icon` spritesheet are supported.
+
+## `setBitmapButtonText()`
+This function updates the text displayed on a bitmap button.
+### Declaration
+```
+void setBitmapButtonText(const string& in, const string& in)
+```
+### Parameters
+1. The name of the bitmap button.
+2. The text to display on the bitmap button.
+
 # ListBox Functions
 Global functions related to the listbox control.
 
@@ -72,3 +108,19 @@ string getListBoxSelectedItem(const string& in)
 1. The name of the listbox.
 ### Returns
 The **translated** text of the item that is currently selected.
+
+# Vertical Layout Functions
+Global functions related to the vertical layout container. This container will automatically resize and reposition the widgets within it.
+
+## `addVerticalLayout()`
+This function creates a new listbox and adds it to a menu/container.
+### Declaration
+```
+void addVerticalLayout(const string& in, const string& in, const string& in, const string& in, const string& in)
+```
+### Parameters
+1. The name of the vertical layout. Can be a full name, in which case the container will be added to the specified menu. If a menu isn't specified, the currently displayed menu will be assumed.
+2. The X coordinate of the new vertical layout.
+3. The Y coordinate of the new vertical layout.
+4. The width of the new vertical layout.
+5. The height of the new vertical layout.
