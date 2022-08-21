@@ -93,6 +93,16 @@ bool getVSync()
 The current v-sync setting.
 
 
+## `handleMapInput()`
+Typically called by the `Map` menu's `HandleInput` function so that the game scripts can handle input separately from the menus.
+### Declaration
+```
+void handleMapInput(const dictionary@)
+```
+### Parameters
+1. The dictionary of controls that are currently being triggered.
+
+
 ## `info()`
 This function writes a string to the log file, through the `game_engine` object.
 ### Declaration
@@ -101,6 +111,17 @@ void info(const string& in)
 ```
 ### Parameters
 1. The string to write to the log file.
+
+
+## `loadMap()`
+This function loads a new map and switches to the given menu. If this function is called when there's already a map open, an error will be logged and no menu switching will occur.
+### Declaration
+```
+void loadMap(const string& in, const string& in)
+```
+### Parameters
+1. The path to the map file to open.
+2. The name of the menu to switch to once the map has been loaded. Usually, whatever the `assets` of the game considers to be the `Map` menu.
 
 
 ## `loadMusicConfig()`
@@ -132,6 +153,22 @@ This function rereads the user input JSON script and overwrites all user input c
 ### Declaration
 ```
 void loadUIConfig()
+```
+
+
+## `quitMap()`
+This function closes the currently open map and switches back to the menu that was open when `loadMap()` was called. If this function is called when there is no map currently open, a warning will be logged and no menu switching will occur.
+### Declaration
+```
+void quitMap()
+```
+
+
+## `saveMap()`
+This function saves the currently open map. If this function is called when there is no map currently open, a warning will be logged.
+### Declaration
+```
+void saveMap()
 ```
 
 
