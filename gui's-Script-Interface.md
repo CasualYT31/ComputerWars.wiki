@@ -113,7 +113,7 @@ The **translated** text of the item that is currently selected.
 Global functions related to the vertical layout container. This container will automatically resize and reposition the widgets within it.
 
 ## `addVerticalLayout()`
-This function creates a new listbox and adds it to a menu/container.
+This function creates a new listbox and adds it to a menu/container. It accepts string parameters, which represent expressions. Read [this article](https://tgui.eu/tutorials/0.9/layouts/) for more information.
 ### Declaration
 ```
 void addVerticalLayout(const string& in, const string& in, const string& in, const string& in, const string& in)
